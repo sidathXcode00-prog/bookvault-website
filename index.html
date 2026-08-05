@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookVault - Digital Book Library</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="loading.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<div class="loader">
+
+    <div class="loader-box">
+
+        <div class="loader-logo">
+            Book<span>Vault</span>
+        </div>
+
+
+        <div class="book-loader">
+
+            📖
+
+        </div>
+
+
+        <p>
+            Loading your library...
+        </p>
+
+
+        <div class="progress">
+
+            <div class="progress-bar"></div>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+<body>
+
+
+<!-- Navbar -->
+
+<header>
+
+<nav class="navbar">
+
+
+    <div class="logo">
+        Book<span>Vault</span>
+    </div>
+
+
+    <ul class="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+        <li><a href="book.html">Books</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+
+    </ul>
+
+
+    <div class="nav-buttons">
+
+<div class="nav-buttons">
+
+<a href="login.html">
+
+<button class="login-btn">
+
+Login
+
+</button>
+
+</a>
+
+
+</div>
+
+    </div>
+
+
+</nav>
+
+</header>
+
+
+
+
+<!-- Hero Section -->
+
+
+<section class="hero">
+
+
+<div class="hero-content">
+
+
+<h1>
+
+Discover.
+Read.
+<span>Download.</span>
+
+</h1>
+
+
+<p>
+
+Explore thousands of digital books,
+upload your own PDFs, and build your
+personal online library.
+
+</p>
+
+
+
+<div class="hero-buttons">
+
+
+<button class="primary-btn">
+Explore Books
+</button>
+
+
+<button class="outline-btn">
+Upload PDF
+</button>
+
+
+</div>
+
+
+
+<div class="stats">
+
+
+<div>
+
+<h2>50K+</h2>
+<p>Books</p>
+
+</div>
+
+
+<div>
+
+<h2>20K+</h2>
+<p>Readers</p>
+
+</div>
+
+
+<div>
+
+<h2>100+</h2>
+<p>Categories</p>
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<!-- Book Preview -->
+
+
+<div class="hero-card">
+
+
+<div class="glass-book">
+
+
+<div class="book-cover">
+
+📚
+
+</div>
+
+
+<h3>
+The Knowledge Library
+</h3>
+
+
+<p>
+Digital Edition • PDF
+</p>
+
+
+<button>
+Download
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+</section>
+<!-- Featured Books Section -->
+
+<section class="featured-books">
+
+
+    <div class="section-title">
+
+        <h2>
+            Featured <span>Books</span>
+        </h2>
+
+        <p>
+            Explore our popular digital books and download PDF files instantly.
+        </p>
+
+    </div>
+
+
+
+    <div class="book-container" id="bookContainer">
+
+
+        <!-- Book 1 -->
+
+        <div class="book-card">
+
+
+            <div class="book-image">
+                📘
+            </div>
+
+
+            <h3>
+                The Power of Habit
+            </h3>
+
+
+            <p>
+                Charles Duhigg
+            </p>
+
+
+            <div class="book-info">
+
+                <span>
+                    PDF 8MB
+                </span>
+
+                <span>
+                    ⭐ 4.8
+                </span>
+
+            </div>
+
+
+            <button>
+                Download PDF
+            </button>
+
+
+        </div>
+
+
+
+
+
+        <!-- Book 2 -->
+
+        <div class="book-card">
+
+
+            <div class="book-image">
+                📕
+            </div>
+
+
+            <h3>
+                Atomic Habits
+            </h3>
+
+
+            <p>
+                James Clear
+            </p>
+
+
+            <div class="book-info">
+
+                <span>
+                    PDF 12MB
+                </span>
+
+                <span>
+                    ⭐ 4.9
+                </span>
+
+            </div>
+
+
+            <button>
+                Download PDF
+            </button>
+
+
+        </div>
+
+
+
+
+
+        <!-- Book 3 -->
+
+        <div class="book-card">
+
+
+            <div class="book-image">
+                📗
+            </div>
+
+
+            <h3>
+                Clean Code
+            </h3>
+
+
+            <p>
+                Robert C. Martin
+            </p>
+
+
+            <div class="book-info">
+
+                <span>
+                    PDF 15MB
+                </span>
+
+                <span>
+                    ⭐ 4.7
+                </span>
+
+            </div>
+
+
+            <button>
+                Download PDF
+            </button>
+
+
+        </div>
+
+
+
+    </div>
+
+
+</section>
+<!-- Search & Categories Section -->
+
+<section class="library-section">
+
+
+    <div class="library-header">
+
+
+        <h2>
+            Explore Our <span>Library</span>
+        </h2>
+
+
+        <p>
+            Find your favourite books from different categories.
+        </p>
+
+
+
+        <div class="search-box">
+
+
+            <input 
+            type="text"
+            placeholder="Search books, authors, categories...">
+
+
+            <button>
+                Search
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <div class="categories">
+
+
+
+        <div class="category-card">
+
+            <div>
+                📖
+            </div>
+
+            <h3>
+                Fiction
+            </h3>
+
+            <p>
+                1200+ Books
+            </p>
+
+        </div>
+
+
+
+
+
+        <div class="category-card">
+
+            <div>
+                💻
+            </div>
+
+            <h3>
+                Technology
+            </h3>
+
+            <p>
+                850+ Books
+            </p>
+
+        </div>
+
+
+
+
+
+        <div class="category-card">
+
+            <div>
+                🧠
+            </div>
+
+            <h3>
+                Self Development
+            </h3>
+
+            <p>
+                600+ Books
+            </p>
+
+        </div>
+
+
+
+
+
+        <div class="category-card">
+
+            <div>
+                🎓
+            </div>
+
+            <h3>
+                Education
+            </h3>
+
+            <p>
+                1500+ Books
+            </p>
+
+        </div>
+
+
+
+
+
+        <div class="category-card">
+
+            <div>
+                💼
+            </div>
+
+            <h3>
+                Business
+            </h3>
+
+            <p>
+                900+ Books
+            </p>
+
+        </div>
+
+
+
+
+
+        <div class="category-card">
+
+            <div>
+                🌎
+            </div>
+
+            <h3>
+                History
+            </h3>
+
+            <p>
+                700+ Books
+            </p>
+
+        </div>
+
+
+
+    </div>
+
+
+</section>
+<!-- Reviews Section -->
+
+<section class="reviews-section">
+
+
+    <div class="section-title">
+
+        <h2>
+            What Our <span>Readers Say</span>
+        </h2>
+
+        <p>
+            Thousands of readers trust BookVault every day.
+        </p>
+
+    </div>
+
+
+
+
+    <div class="review-container">
+
+
+        <div class="review-card">
+
+
+            <div class="user">
+
+                <div class="user-avatar">
+                    A
+                </div>
+
+
+                <div>
+
+                    <h3>
+                        Alex Johnson
+                    </h3>
+
+                    <p>
+                        Student
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <p class="review-text">
+
+                "BookVault makes finding educational
+                books extremely easy. The design is
+                clean and professional."
+
+            </p>
+
+
+
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+        <div class="review-card">
+
+
+            <div class="user">
+
+                <div class="user-avatar">
+                    S
+                </div>
+
+
+                <div>
+
+                    <h3>
+                        Sarah Wilson
+                    </h3>
+
+                    <p>
+                        Reader
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <p class="review-text">
+
+                "I love the simple download system.
+                I can access my favourite books anywhere."
+
+            </p>
+
+
+
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="review-card">
+
+
+            <div class="user">
+
+                <div class="user-avatar">
+                    M
+                </div>
+
+
+                <div>
+
+                    <h3>
+                        Michael Lee
+                    </h3>
+
+                    <p>
+                        Developer
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <p class="review-text">
+
+                "A great platform for sharing and
+                discovering digital knowledge."
+
+            </p>
+
+
+
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+
+        </div>
+
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+
+<!-- Footer -->
+
+
+<footer>
+
+
+    <div class="footer-content">
+
+
+        <div class="footer-logo">
+
+            <h2>
+                Book<span>Vault</span>
+            </h2>
+
+
+            <p>
+                Your modern digital book library.
+            </p>
+
+        </div>
+
+
+
+
+
+        <div>
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="#">
+                Home
+            </a>
+
+            <a href="#">
+                Books
+            </a>
+
+            <a href="#">
+                Categories
+            </a>
+
+
+        </div>
+
+
+
+
+
+
+        <div>
+
+            <h3>
+                Support
+            </h3>
+
+            <a href="#">
+                Contact
+            </a>
+
+            <a href="#">
+                Privacy
+            </a>
+
+            <a href="#">
+                Terms
+            </a>
+
+
+        </div>
+
+
+
+
+    </div>
+
+
+
+
+    <div class="copyright">
+
+        © 2026 BookVault. All Rights Reserved.
+
+    </div>
+
+
+</footer>
+
+
+
+
+<script src="script.js"></script>
+<script src="loading.js"></script>
+
+
+</body>
+
+</html>
